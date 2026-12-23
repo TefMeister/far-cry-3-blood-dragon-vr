@@ -1,6 +1,8 @@
 # Research index
 
-**Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: The other maker is found: DrGonzaga's blood-dragon-vr, <https://github; pointer in engine-research/inbox/.
+**Last `/gr` pass: 2026-12-23 — CHECK-IN.** Inbox empty. Watch row: DrGonzaga's Blood Dragon VR reached **v0.75.1** (2026-12-14): left-handed play, corrected prompts, and a fix for controllers rumbling without end when a second pad is connected. Pointer left.
+
+_Previous: **Last `/gr` pass: 2026-11-28 — CHECK-IN.** Inbox empty; watch-list re-check only: The other maker is found: DrGonzaga's blood-dragon-vr, <https://github; pointer in engine-research/inbox/._
 
 _Previous: **Last `/gr` pass: 2026-11-14 (check-ins beside the Keeper's sweep of the same day) — CHECK-IN.** Inbox empty; watch check only: no Blood Dragon VR mod found. Nothing new._
 

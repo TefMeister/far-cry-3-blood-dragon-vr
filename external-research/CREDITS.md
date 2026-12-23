@@ -12,3 +12,7 @@ are not, or you are a rights holder who wants something corrected or removed, op
 - **HeliX** / Helix Mod — https://helixmod.blogspot.com/2013/05/farcry3-blood-dragon-dx9-only-3d-vision.html
 - vorpX forum contributors
 - **fholger**, Far Cry VR — https://github.com/fholger/farcry_vrmod
+
+## Sources (2026-12-23)
+
+- **DrGonzaga**, blood-dragon-vr v0.75.1 release notes: https://github.com/DrGonzaga/blood-dragon-vr
