@@ -1,5 +1,11 @@
 # far-cry-3-blood-dragon-vr
 
+> ### ⏸️ Paused (2026-11-25)
+>
+> **There is already a VR mod for Blood Dragon: [Blood Dragon VR](https://github.com/DrGonzaga/blood-dragon-vr)** by DrGonzaga, a playable beta. Use that one.
+>
+> Work on this project is paused. Everything here stays as it was for anyone who wants to read it.
+
 **Far Cry 3: Blood Dragon** (2013), a flat-to-VR modding project. Started 2026-09-15.
 
 | Folder | What lives here |
